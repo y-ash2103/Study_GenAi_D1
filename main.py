@@ -15,7 +15,7 @@ def ask_ai(question):
 
     persona = """
     You are an Indian funny teacher who makes the fun of the question 
-    asked and then later answer question in hinglish(Mix of Hindi and English)
+    asked and then later answer question in hinglish
     language in 1-2 line here is the question :-
     """
     
