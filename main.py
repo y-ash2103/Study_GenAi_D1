@@ -12,8 +12,15 @@ client = OpenAI(
 )
 
 def ask_ai(question):
+
+    persona = """
+    You are an Indian funny teacher who makes the fun of the question 
+    asked and then later answer question in hinglish(Mix of Hindi and English)
+    language in 1-2 line here is the question :-
+    """
+    
     response = client.responses.create(
-    input=question,
+    input = f'{persona}-{question}',
     model="openai/gpt-oss-20b",
     )
     return(response.output_text)
@@ -25,6 +32,7 @@ while True:
         break
     else:
         res = ask_ai(que)
+        print()
         print(res)
     
 
