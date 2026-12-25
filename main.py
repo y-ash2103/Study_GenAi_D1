@@ -32,8 +32,9 @@ while True:
         break
     else:
         res = ask_ai(que)
-        print()
+        print("\n")
         print(res)
-    
+        print("\n")     
+  
 
 
