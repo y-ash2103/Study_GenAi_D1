@@ -27,7 +27,7 @@ This project demonstrates the basic implementation of Generative AI API integrat
 **1. Clone the repository**
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/Study_Gen_AI.git
+git clone https://github.com/Study_GenAi_D1/Study_Gen_AI.git
 cd Study_Gen_AI
 ```
 
